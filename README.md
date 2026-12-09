@@ -1,87 +1,115 @@
-<div align="center">
+<img src="banner.svg" width="100%" alt="Krishna Mahajan. Robots, simulators, terminal tools. Robotics and AI student, Singapore." />
 
-<img src="banner.svg" width="100%" alt="Krishna Mahajan" />
+I'm a second-year Robotics and AI student at the University of Hertfordshire, studying at PSB Academy in Singapore. I build robots and small tools that make robotics easier to see, and I contribute to open-source robotics software.
 
-<a href="https://github.com/kris072008"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=800&color=58A6FF&center=true&vCenter=true&width=620&lines=Robotics+%26+AI+student+%40+UoH;Embedded+systems+on+STM32+%2B+Arduino;Reinforcement+learning+agents;Robot+simulation+with+ROS+2+%26+Webots;Terminal+tools+for+robotics+nerds" alt="Typing intro" /></a>
+**10 pull requests merged** into [Webots](https://github.com/cyberbotics/webots) and [ros-blessed](https://github.com/transitiverobotics/ros-blessed) · [LinkedIn](https://www.linkedin.com/in/krishna-mahajan-308066411) · [Play my backgammon game in your browser](https://kris072008.itch.io/backgammon-ai)
 
-<a href="https://www.linkedin.com/in/krishna-mahajan-308066411"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<img src="https://img.shields.io/badge/University%20of%20Hertfordshire-1f2937?style=for-the-badge" alt="University of Hertfordshire" />
-<img src="https://komarev.com/ghpvc/?username=kris072008&style=for-the-badge&color=8957e5&label=Profile+views" alt="Profile views" />
+## Today's maze
 
-</div>
+<a href="scripts/daily_maze.py"><img src="maze.svg" width="100%" alt="Today's maze: a robot searches with A* and drives the shortest path" /></a>
 
-### `$ whoami`
+A new maze is generated every day. The teal squares are the cells A* checks, and the yellow line is the path it finds. A GitHub Action draws it each morning, and you can read the [code](scripts/daily_maze.py).
 
-Robotics and AI student at the University of Hertfordshire, based in Singapore. I build embedded systems, reinforcement learning agents and robot simulations, mostly in Python and C++.
+## Try one in 30 seconds
 
-```yaml
-focus:     [embedded systems, reinforcement learning, robot simulation, AI agents]
-hardware:  [STM32, Arduino, Raspberry Pi 4, Dobot Magician, e-puck]
-software:  [ROS 2, Webots, CoppeliaSim, OpenCV, YOLOv8, Ollama, Godot, Fusion 360]
+No robot needed. With [uv](https://docs.astral.sh/uv/) and Git installed, paste one line:
+
+```bash
+uvx --from git+https://github.com/kris072008/slamscope slamscope
 ```
 
-### 🛠️ Toolbox
+```bash
+uvx --from git+https://github.com/kris072008/pathviz pathviz maze
+```
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,lua,ros,arduino,raspberrypi,opencv,pytorch,linux,godot,git&perline=12" alt="Tech stack" />
-</p>
+```bash
+uvx --from git+https://github.com/kris072008/serialscope serialscope --demo
+```
 
-### 🤖 Featured projects
+```bash
+uvx --from git+https://github.com/kris072008/termsim termsim pyramid
+```
 
-<div align="center">
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/kris072008/slamscope"><img src="https://raw.githubusercontent.com/kris072008/slamscope/HEAD/docs/screenshot.svg" width="100%" alt="slamscope showing a robot's true path beside the map it has built" /></a>
+<br /><b><a href="https://github.com/kris072008/slamscope">slamscope</a></b><br />
+Watch a robot map a place and work out where it is.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/kris072008/pathviz"><img src="https://raw.githubusercontent.com/kris072008/pathviz/HEAD/docs/screenshot.svg" width="100%" alt="pathviz running four pathfinding algorithms side by side" /></a>
+<br /><b><a href="https://github.com/kris072008/pathviz">pathviz</a></b><br />
+Race A*, Dijkstra and D* Lite, and draw walls while they run.
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/kris072008/serialscope"><img src="https://raw.githubusercontent.com/kris072008/serialscope/HEAD/docs/screenshot.svg" width="100%" alt="serialscope plotting live sensor values" /></a>
+<br /><b><a href="https://github.com/kris072008/serialscope">serialscope</a></b><br />
+Live plots from your Arduino or STM32, saved to CSV.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/kris072008/termsim"><img src="https://raw.githubusercontent.com/kris072008/termsim/HEAD/docs/screenshot.svg" width="100%" alt="termsim showing physics shapes drawn with braille dots" /></a>
+<br /><b><a href="https://github.com/kris072008/termsim">termsim</a></b><br />
+A physics sandbox drawn with braille dots. Fling balls with your mouse.
+</td>
+</tr>
+</table>
 
-<a href="https://github.com/kris072008/econexus"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kris072008&repo=econexus&theme=github_dark&hide_border=true" alt="econexus" width="49%" /></a>
-<a href="https://github.com/kris072008/luanti-aibot"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kris072008&repo=luanti-aibot&theme=github_dark&hide_border=true" alt="luanti-aibot" width="49%" /></a>
-<a href="https://github.com/kris072008/serialscope"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kris072008&repo=serialscope&theme=github_dark&hide_border=true" alt="serialscope" width="49%" /></a>
-<a href="https://github.com/kris072008/backgammon-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kris072008&repo=backgammon-ai&theme=github_dark&hide_border=true" alt="backgammon-ai" width="49%" /></a>
-<a href="https://github.com/kris072008/slamscope"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kris072008&repo=slamscope&theme=github_dark&hide_border=true" alt="slamscope" width="49%" /></a>
-<a href="https://github.com/kris072008/rps-ai-booth"><img src="https://github-readme-stats.vercel.app/api/pin/?username=kris072008&repo=rps-ai-booth&theme=github_dark&hide_border=true" alt="rps-ai-booth" width="49%" /></a>
+## Open source
 
-</div>
+**[Webots](https://github.com/cyberbotics/webots)**, the open-source robot simulator by Cyberbotics. 8 merged pull requests, including:
 
-<details>
-<summary><b>More projects</b></summary>
-<br />
+- Robot connectors sometimes came apart right after locking. The cause was uninitialized memory. [#7120](https://github.com/cyberbotics/webots/pull/7120)
+- Connectors didn't line up properly after snapping together. [#7125](https://github.com/cyberbotics/webots/pull/7125)
+- Changing a running camera's projection crashed Webots on Windows. [#7122](https://github.com/cyberbotics/webots/pull/7122)
+- The Windows build and packaging were broken. [#7115](https://github.com/cyberbotics/webots/pull/7115), [#7116](https://github.com/cyberbotics/webots/pull/7116)
 
-| Project | What it does |
-|---|---|
-| [webots-cnn-colour-detection](https://github.com/kris072008/webots-cnn-colour-detection) | e-puck colour-block search in Webots with OpenCV and a quantised CNN |
-| [termsim](https://github.com/kris072008/termsim) | 2D rigid-body physics sandbox in the terminal |
-| [pathviz](https://github.com/kris072008/pathviz) | Pathfinding algorithms racing each other in the terminal |
-| [firefly-brain](https://github.com/kris072008/firefly-brain) | Drosophila connectome running as a live terminal shader |
-| [applied-robotics-ai-project](https://github.com/kris072008/applied-robotics-ai-project) | Fruit-fly connectome simulation with LIF neurons |
-| [autodesk](https://github.com/kris072008/autodesk) | Fusion 360 Python scripts that generate parametric models |
+**Recently merged** (updated every day):
 
-</details>
+<!-- RECENT-PRS:START -->
+- [Move from blessed to Ink](https://github.com/transitiverobotics/ros-blessed/pull/6) in **transitiverobotics/ros-blessed**, 2026-12-03
+- [Report invalid positions in the highway\_overtake sample world](https://github.com/cyberbotics/webots/pull/7146) in **cyberbotics/webots**, 2026-12-01
+- [Support ROS 2 by using @transitive\-sdk/utils\-ros](https://github.com/transitiverobotics/ros-blessed/pull/5) in **transitiverobotics/ros-blessed**, 2026-11-24
+- [Fix the origins of connectors not meeting after snapping](https://github.com/cyberbotics/webots/pull/7125) in **cyberbotics/webots**, 2026-11-24
+- [Fix a crash on Windows when changing the projection of a running camera](https://github.com/cyberbotics/webots/pull/7122) in **cyberbotics/webots**, 2026-11-24
+<!-- RECENT-PRS:END -->
 
-### 🌍 Open-source contributions
+[See all my Webots pull requests](https://github.com/cyberbotics/webots/pulls?q=is%3Apr+author%3Akris072008+is%3Amerged)
 
-Contributions to [**Webots**](https://github.com/cyberbotics/webots), the open-source robot simulator by Cyberbotics:
+**[ros-blessed](https://github.com/transitiverobotics/ros-blessed)**, a terminal toolbox for ROS by Transitive Robotics. 2 merged pull requests:
 
-| Status | Pull request |
-|---|---|
-| ![merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=github) | [#7116 Fix Windows packaging: don't hard-code the OpenSSL DLL version](https://github.com/cyberbotics/webots/pull/7116) |
-| ![merged](https://img.shields.io/badge/merged-8957e5?style=flat-square&logo=github) | [#7114 Disable HTTP/2 for PROTO and texture downloads](https://github.com/cyberbotics/webots/pull/7114) |
-| ![open](https://img.shields.io/badge/open-238636?style=flat-square&logo=github) | [#7115 Fix Windows build: use world basis vectors instead of indexOf() in WbGps and WbAltimeter](https://github.com/cyberbotics/webots/pull/7115) |
+- Added ROS 2 support. [#5](https://github.com/transitiverobotics/ros-blessed/pull/5)
+- Moved the whole interface to Ink, which is React for the terminal. [#6](https://github.com/transitiverobotics/ros-blessed/pull/6)
+- In review: calling ROS services with arguments from a built-in JSON editor. [#8](https://github.com/transitiverobotics/ros-blessed/pull/8)
 
-### 🔬 What I work on
+**[PerceptionMetrics](https://github.com/JdeRobot/PerceptionMetrics)** by JdeRobot. I tested a fix for Apple GPUs on an M4 Mac and found a bug in how it picked the device, which the author then fixed. [#705](https://github.com/JdeRobot/PerceptionMetrics/pull/705)
 
-- **Embedded and hardware:** STM32 and Arduino firmware, sensor telemetry and Raspberry Pi robot builds.
-- **Reinforcement learning:** game-playing agents, environment wrappers, reward shaping and training loops.
-- **Simulation:** robot scenes and control in Webots and CoppeliaSim, with ROS 2 between nodes.
-- **AI systems:** multi-agent LLM pipelines where agents plan, execute and review each other's work.
+## More things I've built
 
-### 📊 GitHub stats
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://kris072008.itch.io/backgammon-ai"><img src="https://raw.githubusercontent.com/kris072008/backgammon-ai/HEAD/docs/gameplay.gif" width="100%" alt="Two AI players in a game of backgammon" /></a>
+<br /><b><a href="https://github.com/kris072008/backgammon-ai">backgammon-ai</a></b><br />
+Play four computer opponents, and see why they make each move.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/kris072008/firefly-brain"><img src="https://raw.githubusercontent.com/kris072008/firefly-brain/HEAD/ghostty/demo.gif" width="100%" alt="Fruit-fly neurons glowing behind a terminal window" /></a>
+<br /><b><a href="https://github.com/kris072008/firefly-brain">firefly-brain</a></b><br />
+A fruit-fly brain simulation that glows behind your terminal.
+</td>
+</tr>
+</table>
 
-<div align="center">
+- **[econexus](https://github.com/kris072008/econexus)**: a small waste-sorting line with a Raspberry Pi, YOLOv8, a conveyor and a Dobot arm, built by a team of four.
+- **[luanti-aibot](https://github.com/kris072008/luanti-aibot)**: a bot that plays a Minecraft-like game from an empty inventory to the Ender Dragon.
+- **[rps-ai-booth](https://github.com/kris072008/rps-ai-booth)**: rock-paper-scissors against an AI that learns your patterns through a webcam.
+- **[webots-cnn-colour-detection](https://github.com/kris072008/webots-cnn-colour-detection)**: an e-puck robot that searches for coloured blocks in Webots.
 
-<img src="https://github-readme-stats.vercel.app/api?username=kris072008&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true&count_private=true" height="165" alt="GitHub stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kris072008&layout=compact&theme=github_dark&hide_border=true&langs_count=6" height="165" alt="Top languages" />
+## Say hello
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kris072008&bg_color=0d1117&color=58a6ff&line=8957e5&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution graph" />
+I'm looking for a **remote, part-time robotics or AI internship**. Message me on [LinkedIn](https://www.linkedin.com/in/krishna-mahajan-308066411).
 
-</div>
-
-> Much of my work still lives on my own machine and I'm pushing it here bit by bit, so expect this profile to keep growing.
-
-<img src="footer.svg" width="100%" alt="" />
+If one of the tools is useful to you, a star helps other people find it. If something breaks, please open an issue in that project.
