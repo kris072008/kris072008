@@ -69,11 +69,11 @@ A physics sandbox drawn with braille dots. Fling balls with your mouse.
 **Recently merged** (updated every day):
 
 <!-- RECENT-PRS:START -->
+- [Show the messages of physics plugins printed during the world load](https://github.com/cyberbotics/webots/pull/7201) in **cyberbotics/webots**, 2026-12-16
 - [Fix mass properties of mesh bounding objects computed after the load](https://github.com/cyberbotics/webots/pull/7192) in **cyberbotics/webots**, 2026-12-15
 - [Move from blessed to Ink](https://github.com/transitiverobotics/ros-blessed/pull/6) in **transitiverobotics/ros-blessed**, 2026-12-03
 - [Report invalid positions in the highway\_overtake sample world](https://github.com/cyberbotics/webots/pull/7146) in **cyberbotics/webots**, 2026-12-01
 - [Support ROS 2 by using @transitive\-sdk/utils\-ros](https://github.com/transitiverobotics/ros-blessed/pull/5) in **transitiverobotics/ros-blessed**, 2026-11-24
-- [Fix the origins of connectors not meeting after snapping](https://github.com/cyberbotics/webots/pull/7125) in **cyberbotics/webots**, 2026-11-24
 <!-- RECENT-PRS:END -->
 
 [See all my Webots pull requests](https://github.com/cyberbotics/webots/pulls?q=is%3Apr+author%3Akris072008+is%3Amerged)
