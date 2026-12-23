@@ -69,11 +69,11 @@ A physics sandbox drawn with braille dots. Fling balls with your mouse.
 **Recently merged** (updated every day):
 
 <!-- RECENT-PRS:START -->
+- [Test the e\-stop, bumper and BMS handlers on real rclpy nodes](https://github.com/Agroecology-Lab/Sowbot/pull/225) in **Agroecology-Lab/Sowbot**, 2026-12-22
 - [Fix a crash when a field change regenerates a PROTO deleting the fields being updated](https://github.com/cyberbotics/webots/pull/7212) in **cyberbotics/webots**, 2026-12-19
 - [Update the field editor when the selected field is changed by the simulation](https://github.com/cyberbotics/webots/pull/7206) in **cyberbotics/webots**, 2026-12-19
 - [Fix the cache test failing when cyberbotics.com cannot be reached](https://github.com/cyberbotics/webots/pull/7217) in **cyberbotics/webots**, 2026-12-19
 - [Fix force TouchSensor returning 0 when it is the end point of a joint](https://github.com/cyberbotics/webots/pull/7213) in **cyberbotics/webots**, 2026-12-18
-- [Fix TouchSensor.getValues returning an unbounded pointer in Python](https://github.com/cyberbotics/webots/pull/7214) in **cyberbotics/webots**, 2026-12-18
 <!-- RECENT-PRS:END -->
 
 [See all my Webots pull requests](https://github.com/cyberbotics/webots/pulls?q=is%3Apr+author%3Akris072008+is%3Amerged)
